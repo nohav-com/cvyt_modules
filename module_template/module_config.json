@@ -1,0 +1,6 @@
+{
+    "name": "<name of the module>",
+    "version" : "<version of the module>",
+    "description": "<description of the module>",
+    "class_name": "<name of the main class/ class from *widget.py file = optional, but suggested>"   
+}
